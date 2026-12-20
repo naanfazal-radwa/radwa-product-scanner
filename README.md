@@ -17,3 +17,4 @@ React/Vite dashboard for the existing Supabase `products` and `app_admins` table
 **Excel:** Import headers: `barcode, product_name, product_name_ar, description, description_ar, category`. Format barcodes as **Text** in Excel. Imports use barcode upsert; blank optional fields will replace existing values.
 
 **Limitations:** No device APK or offline cache included. Connection and deployment are not verified in your environment.
+Radwa Product Scanner - Initial Deployment
