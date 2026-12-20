@@ -18,3 +18,4 @@ React/Vite dashboard for the existing Supabase `products` and `app_admins` table
 
 **Limitations:** No device APK or offline cache included. Connection and deployment are not verified in your environment.
 Radwa Product Scanner - Initial Deployment
+Deployment trigger - corrected src folder
